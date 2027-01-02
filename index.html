@@ -1,21 +1,38 @@
-<!DOCTYPE html> <!-- Tells the browser this document uses HTML5 -->
-<html lang="en"> <!-- Root element that wraps all content; sets page language to English -->
-<head> <!-- Holds behind-the-scenes page info and settings (not visible on the page) -->
-    <meta charset="UTF-8"> <!-- Ensures text and special characters display properly -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page scale properly on mobile screens -->
-    <title>My First Website</title> <!-- Sets the text shown on the browser tab -->
-    <style> /* Starts internal CSS styling rules for the page */
-        body { /* Targets everything inside the <body> tag */
-            font-family: sans-serif; /* Uses a clean, modern font without decorative strokes */
-            max-width: 600px; /* Prevents text lines from stretching too wide on large screens */
-            margin: 40px auto; /* Adds 40px space top/bottom and centers the block horizontally */
-            padding: 0 20px; /* Adds 20px of breathing room on the left and right edges */
-            line-height: 1.6; /* Increases vertical spacing between lines of text for readability */
-        } /* Ends the styling rules for body */
-    </style>
-</head> <!-- Closes the head section -->
-<body> <!-- Holds all the visible content that users see on the webpage -->
-  <p>test commit</p>
-    <h1 title="i love you :3">happy new year baby!!</h1> <!-- Main top-level heading (largest default text) -->
-</body> <!-- Closes the visible body section -->
-</html> <!-- Closes the entire HTML document -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mischka's special website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>woah!! a website!!</h1>
+        <p class="smalltext secret" title="i love you :3">psst... hover your cursor over me...</p>
+        
+        <details class="inline-reveal">
+            <summary class="reveal-btn">click meeee</summary>
+            <div class="inline-text">
+                <p>ive been learning html for a few days but since i am a Very Fast Learner (ive just learned this shit before) i put together a simple page for you :></p>
+        
+                <div class="img-frame">
+                    <img src="image.jpeg" alt="in case the image doesn't load..." class="normal-img">
+                </div>
+        
+                <p>ive been so busy these past couple days that i havent been able to prepare a proper new years gift to you... i mean we dont really do that shit but two years ago i wrote a SONG for you so whats stopping me from making you something special regardless</p>
+                
+                <p class="smalltext">
+                    (even if its not in the medium that im Quite used to...)
+                    <br>
+                    (...although learning this IS very useful for my degree program!!)
+                </p>
+                <p><a href="page2.html" class="next-btn">next page... →</a></p>
+            </div>
+        </details>
+    </div>
+</body>
+</html>

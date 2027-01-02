@@ -1,0 +1,308 @@
+/* Cozy pastel polka-dot background & centered layout */
+body {
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+    background-color: #fff0f5;
+    background-image: radial-gradient(#ffc2d1 1.5px, transparent 1.5px);
+    background-size: 24px 24px;
+    font-family: 'Quicksand', sans-serif;
+    color: #4a3f46;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* Main letter/card container */
+.card {
+    background-color: #ffffff;
+    max-width: 580px;
+    width: 100%;
+    padding: 40px 35px;
+    border-radius: 24px;
+    border: 3px solid #ffb3c6;
+    box-shadow: 0 12px 28px rgba(246, 67, 112, 0.25);
+    text-align: center;
+    line-height: 1.7;
+}
+
+/* Big playful heading */
+h1 {
+    font-family: 'Fredoka', sans-serif;
+    color: #ff5c8a;
+    font-size: 2.3rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    font-family: 'Fredoka', sans-serif;
+    color: #de4d76;
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+/* General paragraphs */
+p {
+    font-size: 1.05rem;
+    margin: 18px 0;
+}
+
+/* Small side-notes */
+.smalltext {
+    font-size: 0.88rem;
+    color: #8c7a84;
+    font-style: italic;
+}
+
+/* Highlight the hover secret slightly */
+.secret {
+    display: inline-block;
+    background-color: #ffe5ec;
+    color: #d84374;
+    padding: 4px 12px;
+    border-radius: 999px;
+    cursor: help;
+    margin-top: 0;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.secret:hover {
+    transform: scale(1.06);
+    background-color: #ffc2d1;
+}
+
+/* Polaroid-style frame for your image */
+.img-frame {
+    display: inline-block;
+    background: #ffffff;
+    padding: 12px 12px 28px 12px;
+    border: 1px solid #f0d6de;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+    margin: 15px 0;
+}
+
+
+.normal-img {
+    max-width: 100%;
+    max-height: 320px;
+    border-radius: 4px;
+    display: block;
+}
+
+.next-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 28px;
+    background-color: #ff5c8a;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.1rem;
+    border-radius: 999px;
+    box-shadow: 0 5px 0 #d83b68;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.next-btn:hover {
+    background-color: #ff759c;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 #d83b68;
+}
+
+.next-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #d83b68;
+}
+
+.reveal-box {
+    margin: 18px auto;
+    max-width: 480px;
+    background-color: #fff5f8;
+    border: 2px dashed #ff8fab;
+    border-radius: 16px;
+    padding: 12px 16px;
+    text-align: center;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.reveal-box summary {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.05rem;
+    color: #d84374;
+    cursor: pointer;
+    list-style: none;
+    padding: 6px 10px;
+    border-radius: 10px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+/* Remove default browser arrow */
+.reveal-box summary::-webkit-details-marker {
+    display: none;
+}
+
+.reveal-box summary:hover {
+    background-color: #ffe5ec;
+    transform: scale(1.03);
+}
+
+.reveal-box[open] {
+    background-color: #ffffff;
+    border-style: solid;
+}
+
+.reveal-content {
+    margin-top: 10px;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Inner nested reveal box */
+.reveal-box.nested {
+    background-color: #fff0f5;
+    border-color: #ffb3c6;
+    margin: 10px auto 4px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.inline-reveal {
+    margin-top: 8px;
+}
+
+.inline-reveal summary.reveal-btn {
+    display: inline-block;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.95rem;
+    background-color: #ffe5ec;
+    color: #d84374;
+    padding: 8px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    list-style: none;
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.inline-reveal summary.reveal-btn::-webkit-details-marker {
+    display: none;
+}
+
+.inline-reveal summary.reveal-btn:hover {
+    background-color: #ffc2d1;
+    transform: scale(1.04);
+}
+
+/* Optional: smoothly fade in the revealed text */
+.inline-text {
+    margin-top: 14px;
+}
+
+.inline-reveal[open] > summary.reveal-btn {
+    display: none;
+}
+
+.inline-reveal[open] > .inline-text {
+    animation: fadeIn 0.35s ease;
+}
+
+.reveal-box[open] > .reveal-content {
+    animation: fadeIn 0.35s ease;
+}
+
+.spoiler {
+    background-color: #e2e0e1;
+    color: transparent;
+    padding: 2px 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    user-select: none;
+}
+
+.spoiler:hover {
+    background-color: #f3f2f2;
+    color: #5c5358;
+}
+
+.prev-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #8c7a84;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.prev-link:hover {
+    color: #d84374;
+    text-decoration: underline;
+    transform: translateX(-3px);
+}
+
+.letter-card {
+    background-color: #fffdf9;
+    background-image: linear-gradient(to bottom, transparent 31px, #f7e6ea 32px);
+    background-size: 100% 32px;
+    border: 2px solid #f2cbd5;
+    border-radius: 16px;
+    text-align: left;
+    padding: 45px 40px 35px;
+    box-shadow: 0 12px 28px rgba(216, 67, 116, 0.12);
+    max-width: 600px;
+}
+
+.letter-date {
+    text-align: right;
+    font-size: 0.9rem;
+    color: #a68c96;
+    font-style: italic;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.letter-greeting {
+    font-family: 'Fredoka', sans-serif;
+    color: #d84374;
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.letter-body p {
+    font-size: 1.02rem;
+    line-height: 1.5;
+    color: #4a3f46;
+    margin: 0 0 18px;
+}
+
+.letter-signoff {
+    margin-top: 32px;
+    text-align: right;
+    color: #5c4d55;
+}
+
+.letter-signoff p {
+    margin: 4px 0;
+}
+
+.letter-signature {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.35rem;
+    color: #ff5c8a;
+}
+
+.prev-wrap {
+    text-align: left;
+    margin-top: 28px;
+    margin-bottom: 0;
+}
