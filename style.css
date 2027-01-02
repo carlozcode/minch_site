@@ -306,3 +306,39 @@ p {
     margin-top: 28px;
     margin-bottom: 0;
 }
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+    border-bottom: 2px dashed #ff8fab;
+    color: #d84374;
+    cursor: pointer;
+    outline: none;
+}
+
+.tooltip::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%) translateY(4px);
+    background-color: #ff5c8a;
+    color: #ffffff;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    padding: 6px 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(255, 92, 138, 0.25);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 10;
+}
+
+.tooltip:hover::after,
+.tooltip:focus::after,
+.tooltip:active::after {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
